@@ -2,11 +2,30 @@ body {
     background-color: #f0f0f0;
     font-family: Arial, "微軟正黑體", sans-serif;
     text-align: center;
-    margin-top: 100px;
+    margin: 0;
 }
 
-h1 {
-    color: #333333;
+.header {
+    background-color: #004b97; /* 拓元風格深藍色 */
+    padding: 20px 0;
+    margin-bottom: 40px;
+}
+
+.header h1 {
+    color: #ffffff;
+    margin: 0;
+    font-size: 28px;
+}
+
+.main-content {
+    background-color: #ffffff;
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border-top: 5px solid #cc0000;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
 h2 {
