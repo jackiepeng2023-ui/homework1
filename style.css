@@ -1,0 +1,20 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, "微軟正黑體", sans-serif;
+    text-align: center;
+    margin-top: 100px;
+}
+
+h1 {
+    color: #333333;
+}
+
+h2 {
+    color: #cc0000;
+}
+
+p {
+    font-size: 18px;
+    color: #555555;
+    line-height: 1.5;
+}
